@@ -2,19 +2,19 @@
 Create and deploy a financial microservice to Linux on Z using IBM Cloud Private
 
 ## Short Description
-Create and deploy a financial microservice to Linux on Z using IBM Cloud Private to drive DevSecOps in LinuxOne.
+Create and deploy a Linux virtual machine and its encryption monitoring on LinuxONE and ready to perform cryptography at speed and volume.
 
 ## Offering Type
-LinuxOne | Private Cloud | microsercice | DevOps
+LinuxONE | Cryptography
 
 ## Introduction
-The banking industry recognizes that a public cloud yields benefits but the banks are wary of loss of control or possible security and compliance challenges. Private clouds are at the core of such initiative, allowing banks and financial institutions to leverage existing assets combined with the latest innovations, and providing a DevSecOps mechanism to quickly and efficiently develop applications and deploy microservices into the legacy system.
+Most of organization recognizes that IT security today is one of their biggest challenge. Encryption is so far the best way to protect both data at rest and in motion. However, encryption is always associated to slow or CPU overhead, but not with IBM LinuxONE machine designed to enable Pervasive Encryption. What would you do with a machine that is able to encryption up to 14GB of data with a single core?
 
 ## Author
-By Alexis Chretienne, Manuel Russello and Yann Kindelberger
+By Guillaume Hoareau
 
 ## Code
-https://github.com/IBM/ICp-banking-microservices
+https://github.com/guikarai/ELK-CPACF
 
 ## Demo
 link to demo video
@@ -22,35 +22,26 @@ Video
 link to youtube video
 
 ## Overview
-Private cloud can address these challenges by delivering a fully customizable, secured by design solution including a robust management. It offers the benefits of a public cloud, including rapid deployment and scalability plus ease of use and elasticity, but also provides greater control, increased performance, predictable costs, tighter security and flexible management options. Customize it to your unique needs and security requirements.
+A provisioned instance of a Linux Virtual machine hosted on a LinuxONE can help you to achieve up to 14GB of encryption per second. Moreover, it is possible to monitor operations offloaded on the hardware crypto accelerators. If offload monitoring is not user-friendly, it is possible to magnify it thanks to an ELK (Elasticksearch / Logstash / Kibana) implementation.
 
-The IBM Cloud Private solution delivers an platform designed to adhere to the best practices of developing Microservices application by enabling cloud native development including Docker containers and Kubernetes.
-
-This Journey uses a hybrid cloud architecture to deploy a banking microservice in LinuxOne. This microservice accesses a simulated retail bank applications on an IBM Z Mainframe via banking APIs.
+This Journey uses openssl to stimulate massive data encryption in a Linux virtual machine running on LinuxONE. ELK will be used to create a hardware crypto dashboard.
 
 ## Flow
+The user deploys a linux virutal machine instance.
+The user installs and runs some of the Pervasive Encryption consumable features.
+The user installs an ELK stack.
+The user creates a script to collect hardware cryptographic offload monitoring and to push it to a running Elasticsearch instance.
+The user to create a very simple dashboard with Kibana.
 
-
-The user deploys the application based microservice on the worker Node on Linux on Z using IBM Cloud Private.
-The user installs and runs an instance of his microservice from IBM Cloud Private. The application calls a banking API published in API Connect.
-API Connect calls the back-end Z Mainframe through a banking API published in z/OS Connect EE.
-z/OS Connect EE calls the Account Management System (AMS) running in CICS. A COBOL program processes the request and returns banking data. Finally, banking data are sent back to microservice application in the Worker Node on Linux on Z.
-Included components
+## Included components
 IBM LinuxOne
-IBM Cloud Private
-IBM Z Mainframe
-IBM z/OS Connect Enterprise Edition
-IBM CICS Tansaction Server
-IBM Db2
-Featured technologies
-microservice
-IBM LinuxOne
-IBM Cloud Private
+openSSL
+Elasticsearch
+Logstach
+Kibana
 
 ## Blog
-Blog Title
-Blog Author
-Blog Content
+https://github.com/guikarai/
 
 ## Links
-title: description
+Hands : description
