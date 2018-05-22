@@ -1,34 +1,34 @@
-#Short Name
+### Short Name
 Create and deploy a financial microservice to Linux on Z using IBM Cloud Private
 
-##Short Description
+## Short Description
 Create and deploy a financial microservice to Linux on Z using IBM Cloud Private to drive DevSecOps in LinuxOne.
 
-##Offering Type
+## Offering Type
 LinuxOne | Private Cloud | microsercice | DevOps
 
-##Introduction
+## Introduction
 The banking industry recognizes that a public cloud yields benefits but the banks are wary of loss of control or possible security and compliance challenges. Private clouds are at the core of such initiative, allowing banks and financial institutions to leverage existing assets combined with the latest innovations, and providing a DevSecOps mechanism to quickly and efficiently develop applications and deploy microservices into the legacy system.
 
-##Author
+## Author
 By Alexis Chretienne, Manuel Russello and Yann Kindelberger
 
-##Code
+## Code
 https://github.com/IBM/ICp-banking-microservices
 
-##Demo
+## Demo
 link to demo video
 Video
 link to youtube video
 
-##Overview
+## Overview
 Private cloud can address these challenges by delivering a fully customizable, secured by design solution including a robust management. It offers the benefits of a public cloud, including rapid deployment and scalability plus ease of use and elasticity, but also provides greater control, increased performance, predictable costs, tighter security and flexible management options. Customize it to your unique needs and security requirements.
 
 The IBM Cloud Private solution delivers an platform designed to adhere to the best practices of developing Microservices application by enabling cloud native development including Docker containers and Kubernetes.
 
 This Journey uses a hybrid cloud architecture to deploy a banking microservice in LinuxOne. This microservice accesses a simulated retail bank applications on an IBM Z Mainframe via banking APIs.
 
-##Flow
+## Flow
 
 
 The user deploys the application based microservice on the worker Node on Linux on Z using IBM Cloud Private.
@@ -47,10 +47,10 @@ microservice
 IBM LinuxOne
 IBM Cloud Private
 
-##Blog
+## Blog
 Blog Title
 Blog Author
 Blog Content
 
-##Links
+## Links
 title: description
