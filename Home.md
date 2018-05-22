@@ -27,11 +27,11 @@ A provisioned instance of a Linux Virtual machine hosted on a LinuxONE can help 
 This Journey uses openssl to stimulate massive data encryption in a Linux virtual machine running on LinuxONE. ELK will be used to create a hardware crypto dashboard.
 
 ## Flow
-The user deploys a linux virutal machine instance.
-The user installs and runs some of the Pervasive Encryption consumable features.
-The user installs an ELK stack.
-The user creates a script to collect hardware cryptographic offload monitoring and to push it to a running Elasticsearch instance.
-The user to create a very simple dashboard with Kibana.
+1. The user deploys a linux virutal machine instance.
+2. The user installs and runs some of the Pervasive Encryption consumable features.
+3. The user installs an ELK stack.
+4. The user creates a script to collect hardware cryptographic offload monitoring and to push it to a running Elasticsearch instance.
+5. The user to create a very simple dashboard with Kibana.
 
 ## Included components
 IBM LinuxOne
