@@ -1,11 +1,11 @@
 ### Short Name
-Create and deploy a financial microservice to Linux on Z using IBM Cloud Private
+Create and deploy a dashboard using IBM Cloud Private to monitor LinuxONE crypto activity.
 
 ## Short Description
-Create and deploy a Linux virtual machine and its encryption monitoring on LinuxONE and ready to perform cryptography at speed and volume.
+Create and deploy a Linux virtual machine on IBM LinuxONE. This LinuxONE guest will be tune to be ready to perform cryptography at speed and volume. From there, the encryption activity to be monitored and displayed via an ELK dashboard deploy on ICP.
 
 ## Offering Type
-LinuxONE | Cryptography
+LinuxONE | Cryptography | ICP
 
 ## Introduction
 Most of organization recognizes that IT security today is one of their biggest challenge. Encryption is so far the best way to protect both data at rest and in motion. However, encryption is always associated to slow or CPU overhead, but not with IBM LinuxONE machine designed to enable Pervasive Encryption. What would you do with a machine that is able to encryption up to 14GB of data with a single core?
@@ -15,11 +15,6 @@ By Guillaume Hoareau
 
 ## Code
 https://github.com/guikarai/ELK-CPACF
-
-## Demo
-link to demo video
-Video
-link to youtube video
 
 ## Overview
 A provisioned instance of a Linux Virtual machine hosted on a LinuxONE can help you to achieve up to 14GB of encryption per second. Moreover, it is possible to monitor operations offloaded on the hardware crypto accelerators. If offload monitoring is not user-friendly, it is possible to magnify it thanks to an ELK (Elasticksearch / Logstash / Kibana) implementation.
